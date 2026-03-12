@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Website</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h2>Kalpna Restaurant 🍽️</h2></div>
+        <div>
+           🛒 <span id="countNum">0</span>
+        </div>
+    </header>
+    <section class="first-sec">
+        <div class="sec-part">
+        <h1>Fresh Home Made Food</h1>
+        <p>Delicious & Hygient Meals</p>
+        </div>
+    </section>
+    <section class="second-sec">
+        <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./img/chicken.jpg" alt="" class="">           
+                <h3>Chicken Biryani</h3>
+                <p>Rs 300</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./img/paneer dish.jpg" alt="" class="">           
+                <h3>Paneer Dish</h3>
+                <p>Rs 200</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./img/noodles.jpg" alt="" class="">           
+                <h3>Noodles</h3>
+                <p>Rs 250</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./img/kofta dish.jpg" alt="" class="">           
+                <h3>Kofta Dish</h3>
+                <p>Rs 350</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./img/aloo biryani.jpg" alt="" class="">           
+                <h3>Aloo Biryani</h3>
+                <p>Rs 200</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./img/macaroni.jpg" alt="" class="">           
+                <h3>Macaroni</h3>
+                <p>Rs 100</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./img/dal dish.jpg" alt="" class="">           
+                <h3>Dal dish</h3>
+                <p>Rs 150</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./img/chana dish.jpg" alt="" class="">           
+                <h3>Chana Chaat</h3>
+                <p>Rs 180</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+    </section>
+    <!-- footer  -->
+     <footer>
+        <div>
+            <h2>Your Order</h2><br>
+             <div id="orderList"></div>
+            <h3>Total : Rs<span id="total"> 0</span></h3>
+            
+            <button class="footer-btn" onclick="orderWhatsApp()">Order on whatsApp</button>
+        </div>
+     </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
